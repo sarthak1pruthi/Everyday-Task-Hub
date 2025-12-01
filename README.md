@@ -225,7 +225,10 @@ demo/
 
 ## 👥 Team
 
+- **Uday Awla** - Project Manager
 - **Jatin Bagga** - Developer
+- **Sarthak Pruthi** - Developer
+- **Vaidehi Garge** - Quality Assurance Software Tester
 
 ---
 
